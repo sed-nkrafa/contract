@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กรอกข้อมูลทำสัญญา - รร.นนก.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --navy-dark: #0A192F;
+            --navy-light: #172A45;
+            --gold: #D4AF37;
+            --bg: #F4F7FA;
+            --white: #FFFFFF;
+            --text: #334155;
+            --danger: #DC2626;
+            --blue-btn: #0EA5E9;
+            --blue-btn-hover: #0284C7;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Sarabun', sans-serif; background: var(--bg); color: var(--text); }
+        h1, h2, h3, h4, .font-prompt { font-family: 'Prompt', sans-serif; }
+
+        .header { background: linear-gradient(135deg, var(--navy-dark), var(--navy-light)); color: var(--white); padding: 1.75rem 1.5rem; border-bottom: 4px solid var(--gold); }
+        .header-container { max-width: 1000px; margin: 0 auto; display: flex; align-items: center; gap: 1.5rem; }
+        .logo { width: 104px; height: 104px; object-fit: contain; flex-shrink: 0; }
+        .header-text h1 { font-size: 1.65rem; color: var(--white); }
+        .header-text p { color: var(--gold); font-size: 0.95rem; margin-top: 0.2rem; }
+        .header-sub { color: #CBD5E1; font-size: 0.85rem; margin-top: 0.15rem; }
+
+        .container { max-width: 1000px; margin: 2rem auto; padding: 0 1.5rem; }
+
+        .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.25rem; }
+        .back-link { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--navy-dark); background: var(--white); border: 1px solid #CBD5E1; padding: 0.55rem 1rem; border-radius: 8px; font-family: 'Prompt', sans-serif; font-size: 0.9rem; transition: 0.2s; }
+        .back-link:hover { background: var(--navy-dark); color: var(--white); border-color: var(--navy-dark); }
+
+        .card { background: var(--white); border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); overflow: hidden; }
+        .section-banner { background: linear-gradient(90deg, #0284C7, #0EA5E9); color: var(--white); padding: 1rem 1.5rem; font-family: 'Prompt', sans-serif; font-size: 1.25rem; font-weight: 600; display: flex; align-items: center; gap: 0.6rem; border-bottom: 3px solid var(--gold); }
+
+        .card-body { padding: 1.8rem; }
+        .notice-heading { color: var(--danger); font-family: 'Prompt', sans-serif; font-size: 1.05rem; font-weight: 600; margin-bottom: 1rem; }
+
+        .notice-list { list-style: none; display: flex; flex-direction: column; gap: 0.95rem; font-size: 0.98rem; line-height: 1.65; }
+        .notice-list li { position: relative; padding-left: 1.6rem; }
+        .notice-list li::before { content: "\f192"; font-family: "Font Awesome 6 Free"; font-weight: 900; color: var(--navy-dark); position: absolute; left: 0; top: 0.1rem; font-size: 0.9rem; }
+
+        .examples { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid #E2E8F0; display: flex; flex-direction: column; gap: 0.6rem; }
+        .example-link { color: #1D4ED8; text-decoration: underline; font-size: 0.96rem; width: fit-content; }
+        .example-link:hover { color: var(--navy-dark); }
+
+        .action-area { margin-top: 2rem; text-align: center; }
+        .btn-enter { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background: var(--blue-btn); color: var(--white); text-decoration: none; font-family: 'Prompt', sans-serif; font-size: 1.05rem; font-weight: 600; padding: 0.85rem 2.2rem; border-radius: 999px; box-shadow: 0 6px 18px rgba(2, 132, 199, 0.25); transition: 0.2s; }
+        .btn-enter:hover { background: var(--blue-btn-hover); transform: translateY(-1px); }
+
+        footer { background: var(--navy-dark); color: #94a3b8; text-align: center; padding: 1.5rem; margin-top: 2.5rem; font-size: 0.9rem; }
+
+        @media (max-width: 700px) {
+            .header-container { flex-direction: column; text-align: center; }
+            .card-body { padding: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <img src="logo.png" alt="โลโก้โรงเรียนนายเรืออากาศนวมินทกษัตริยาธิราช" class="logo">
+            <div class="header-text">
+                <h1>การทำสัญญาเข้าเป็นนักเรียนนายเรืออากาศ</h1>
+                <p>โรงเรียนนายเรืออากาศนวมินทกษัตริยาธิราช</p>
+                <div class="header-sub">Navaminda Kasatriyadhiraj Royal Air Force Academy</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="topbar">
+            <a href="index.html" class="back-link">
+                <i class="fa-solid fa-arrow-left"></i> กลับหน้าหลัก
+            </a>
+        </div>
+
+        <section class="card">
+            <div class="section-banner">
+                <i class="fa-solid fa-file-signature"></i>
+                <span>กรอกข้อมูลทำสัญญา</span>
+            </div>
+
+            <div class="card-body">
+                <h2 class="notice-heading">คำแนะนำ</h2>
+
+                <ul class="notice-list">
+                    <li>เข้าระบบกรอกข้อมูลได้ตั้งแต่ 28 ม.ค. - 17 ก.พ.70</li>
+                    <li>เตรียมข้อมูลให้เรียบร้อยก่อนกรอกข้อมูล เนื่องจากต้องกรอกและบันทึกให้แล้วเสร็จภายใน 30 นาที/ครั้ง หากไม่แล้วเสร็จภายในเวลาที่กำหนดระบบจะปิดกั้นอัตโนมัติเพื่อให้กรอกข้อมูลใหม่ ทั้งนี้ เพื่อความปลอดภัยของระบบสารสนเทศ</li>
+                    <li>ใช้เลขอารบิกเท่านั้น</li>
+                    <li>การกรอกข้อมูลในระบบทำสัญญา จะต้องเป็นข้อมูลที่ถูกต้องและเป็นจริงทุกประการ หากปรากฏข้อความ หรือหลักฐานใดเป็นเท็จ จะถูกถอนทะเบียนออกจากการเป็นนักเรียนนายเรืออากาศทันทีและไม่สามารถเรียกร้องใด ๆ จากกองทัพอากาศได้</li>
+                    <li>โปรดตรวจสอบข้อมูลให้ถูกต้อง เมื่อยืนยันข้อมูลแล้วจะไม่สามารถแก้ไขได้ หากต้องการแก้ไขให้ติดต่อ จนท.โทร.0 2534 6000 ต่อ 4-8656<br>ในวันและเวลาราชการ เท่านั้น</li>
+                </ul>
+
+                <div class="examples">
+                    <a href="https://drive.google.com/file/d/1D8Sk2jP037PJJb76iJCFa9P5gyG9sSmo/view?usp=sharing" target="_blank" rel="noopener" class="example-link">
+                        ดูตัวอย่าง หน้ากรอกข้อมูลนักเรียน บิดามารดา และผู้ค้ำประกันผู้ปกครอง ได้ที่คู่มือการทำสัญญา
+                    </a>
+                    
+                </div>
+
+                <div class="action-area">
+                    <a href="https://ams-nkrafa.rtaf.mi.th/registrar/login.asp?avs458171164=1" target="_blank" rel="noopener" class="btn-enter">
+                        <i class="fa-solid fa-right-to-bracket"></i> เข้าสู่ระบบทำสัญญา
+                    </a>
+                </div>
+                <div class="hbg"><img src="images/ตัวอย่างหน้าเว็บเข้าไม่ได้.png" width="" height="" alt="" /></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        แผนกทะเบียนประวัติ กองสถิติและประเมินผล โรงเรียนนายเรืออากาศนวมินทกษัตริยาธิราช โทร. 0 2534 6000 ต่อ 4-8656
+    </footer>
+
+</body>
+</html>
